@@ -74,8 +74,8 @@
     "react": "^19.0.0"
   },
   "devDependencies": {
-    "@fontsource/roboto": "^5.3.0",
-    "@material-symbols/svg-400": "^0.48.1",
+    "@fontsource/roboto": "^5.3.1",
+    "@material-symbols/svg-400": "^0.50.0",
     "@storybook/addon-a11y": "^10.6.3",
     "@storybook/addon-docs": "^10.6.3",
     "@storybook/addon-vitest": "^10.6.3",
@@ -84,9 +84,9 @@
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "@vitejs/plugin-react": "catalog:",
-    "@vitest/browser-playwright": "^5.0.5",
+    "@vitest/browser-playwright": "^5.1.2",
     "@wisp-ui/codegen": "workspace:*",
-    "playwright": "^1.64.1",
+    "playwright": "^1.65.2",
     "react": "catalog:",
     "react-dom": "catalog:",
     "storybook": "^10.6.3",
