@@ -23,7 +23,7 @@
     "check:packages": "pnpm -r --filter \"./packages/*\" exec publint --strict && pnpm -r --filter \"./packages/*\" exec attw --pack . --profile esm-only --exclude-entrypoints theme.css"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.5",
+    "@arethetypeswrong/cli": "^0.18.6",
     "@biomejs/biome": "catalog:",
     "@changesets/cli": "catalog:",
     "publint": "^0.3.25",
